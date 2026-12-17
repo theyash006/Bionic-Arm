@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.pytest_cache/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Data and model artifacts (review before publishing)
+dataset/raw/
+dataset/private/
+*.edf
+*.bdf
+*.fif
+*.pkl
+*.joblib
+*.npy
+*.npz
+*.csv
+
+# Keep explicit documentation/templates
+!dataset/README.md
+!results/RESULTS.md
